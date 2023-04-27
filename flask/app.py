@@ -1,7 +1,8 @@
-from flask import Flask
+from flask import Flask, render_template
 
 app = Flask(__name__)
 
-@app.route('/hello/<name>')
-def hello(name):
-    return render_template('test.html', name=name)
+
+@app.route('/home/gabin/git/test_serveur/flask/')
+def index():
+    return render_template('index.html')
