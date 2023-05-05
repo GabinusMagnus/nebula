@@ -11,3 +11,5 @@ sections auxquelles on voudrait directement sauter...:
 [documentation pour html](https://devdocs.io/html/ "html doc")
 
 [mes notes personnelles !](notes.md "mes notes")
+
+[objet curseur du module sql3 de python](https://docs.python.org/3/library/sqlite3.html#cursor-objects)
