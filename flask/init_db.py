@@ -9,11 +9,11 @@ with open('jeu.sql') as f:
 cur = connection.cursor()
 
 cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
-            ('Lethargii', 156186186456102315358410)
+            ('Lethargii', 152)
             )
 
-cur.execute("INSERT INTO posts (nom_joueur, score) VALUES (?, ?)",
-            ('Kyky', -300)
+cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
+            ('Kyky', 15)
             )
 
 connection.commit()
