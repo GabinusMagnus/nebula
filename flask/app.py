@@ -12,6 +12,6 @@ app = Flask(__name__, template_folder='templates')
 @app.route('/')
 def index():
     conn = get_db_connection()
-    posts = conn.execute('SELECT * FROM jeu.sql').fetchall()
+    scores = conn.execute('SELECT * FROM jeu').fetchall()
     conn.close()
-    return render_template('index.html', posts=posts)
+    return render_template('index.html', scores=scores)

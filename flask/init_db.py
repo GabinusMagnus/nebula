@@ -13,7 +13,7 @@ cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
             )
 
 cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
-            ('Kyky', 15)
+            ('KyLS', 15)
             )
 
 connection.commit()
