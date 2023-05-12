@@ -1,17 +1,12 @@
 import sqlite3
 from flask import Flask, render_template
-
-def get_db_connection():
-    conn = sqlite3.connect('database.db')
-    conn.row_factory = sqlite3.Row
-    return conn
-
 app = Flask(__name__, template_folder='templates')
 
 
 @app.route('/')
 def index():
-    conn = get_db_connection()
-    scores = conn.execute('SELECT * FROM jeu').fetchall()
-    conn.close()
+    conn = sqlite3.connect('database.db')
+    curseur = conn.cursor()
+    curseur.execute('SELECT * FROM jeu')
+    scores = curseur.fetchall()
     return render_template('index.html', scores=scores)

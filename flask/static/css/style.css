@@ -4,3 +4,10 @@ test_css {
     text-align: center;
     padding: 10px;
 }
+
+sql {
+    color: rgb(255, 0, 170);
+    text-align: center;
+    font-size: 18px;
+    background-color: rgb(156, 118, 13);
+}

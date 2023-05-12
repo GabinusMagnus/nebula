@@ -6,15 +6,13 @@
     <title>LIN</title>
 </head>
 <body>
-<h1>On devrait voir quelque chose.</h1>
+<h1>Les deux meilleurs meilleurs scores</h1>
     {% for score_joueur in jeu %}
-        <a href="#">
-            <h2>{{ score_joueur['nom_joueur'] }}</h2>
-        </a>
-        <span class="badge badge-primary">{{ score_joueur['created'] }}</span>
-        <hr>
-    {% endfor %}
+        <sql><tr>
+            <td>{{score_joueur[0]}}</td>
+            <td>{{score_joueur[1]}}</td>
+        </tr></sql>
+    {% endfor %}</sql>
 <test_css>TEST POUR LE CSS</test_css>
 </body>
-<00/html>
-0
+</html>

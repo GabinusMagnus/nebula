@@ -8,12 +8,12 @@ with open('jeu.sql') as f:
 
 cur = connection.cursor()
 
-cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
-            ('Lethargii', 152)
+cur.execute("INSERT INTO jeu (nom_et_score) VALUES (?)",
+            ('Lulu 153752')
             )
 
-cur.execute("INSERT INTO jeu (nom_joueur, score) VALUES (?, ?)",
-            ('KyLS', 15)
+cur.execute("INSERT INTO jeu (nom_et_score) VALUES (?)",
+            ('KyLS 15641')
             )
 
 connection.commit()
