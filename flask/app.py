@@ -7,6 +7,10 @@ app = Flask(__name__, template_folder='templates')
 def index():
     conn = sqlite3.connect('database.db')
     curseur = conn.cursor()
-    curseur.execute('SELECT * FROM database')
-    scores = curseur.fetchall()
+    
+    # Expérimental
+    scores = []
+    for i in range curseur.execute('SELECT * FROM database'):
+        scores.append(i[0])
+        scores.append(i[1])
     return render_template('index.html', scores=scores)
