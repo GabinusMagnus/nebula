@@ -8,6 +8,7 @@ En jouant au jeu, le client renseigne un nom tandis que le jeu renseigne son sco
 
 * [X] Flask opérationnel
 * [X] page html
-* [X] Objet pour gérer la base de données
+* [X] objet curseur pour gérer la base de données
+* [X] afficher la base de données dans le html
 * [ ] Enregistrer score et nom
 * [ ] définir des routines de sécurité au sein du système hôte
