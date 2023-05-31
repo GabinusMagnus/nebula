@@ -1,6 +1,6 @@
 DROP TABLE IF EXISTS jeu;
 
 CREATE TABLE jeu (
-    nom TEXT NOT NULL,
+    nom TEXT,
     score INT NOT NULL
 );

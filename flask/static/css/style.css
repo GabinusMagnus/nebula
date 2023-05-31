@@ -1,4 +1,4 @@
-test_css {
+meilleur {
     border: 2px #eee solid;
     color: green;
     text-align: center;
@@ -10,4 +10,23 @@ sql {
     text-align: center;
     font-size: 18px;
     background-color: rgb(156, 118, 13);
+}
+
+a:link {
+    color:rgb(0, 238, 255);
+    font-size: 16px;
+}
+
+a:visited {
+    color: rgb(9, 59, 5)
+}
+
+a:hover {
+    color: rgb(0, 238, 255);
+    font-size: 20px;
+}
+
+a:active {
+    color: rgb(255, 0, 0);
+    font-size: 8px;
 }

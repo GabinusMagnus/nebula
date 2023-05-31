@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="static/css/style.css">
-    <title>LIN</title>
+    <title>Nebula</title>
 </head>
 <body>
-<h1>Les deux meilleurs meilleurs scores</h1>
-    {% for score_joueur in jeu %}
-        <sql><tr>
-            <td>{{score_joueur[0]}}</td>
-            <td>{{score_joueur[1]}}</td>
-        </tr></sql>
-    {% endfor %}</sql>
-<test_css>TEST POUR LE CSS</test_css>
+<h1>Le meilleur joueur</h1>
+    <meilleur>
+        {{ meilleur_joueur }}
+    </meilleur>
+<br>
+<br>
+<br>
+<br>
+<a href="table">Tableau des scores</a>
 </body>
 </html>

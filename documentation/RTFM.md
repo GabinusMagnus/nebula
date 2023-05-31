@@ -4,7 +4,7 @@
 
 sections auxquelles on voudrait directement sauter...:
 
-* [application minimale](exemple_appli.md "exemple flask")
+[application minimale](exemple_appli.md "exemple flask")
 
 
 

@@ -8,9 +8,18 @@ def index():
     conn = sqlite3.connect('database.db')
     curseur = conn.cursor()
     
-    # Expérimental
-    scores = []
-    for i in range curseur.execute('SELECT * FROM database'):
-        scores.append(i[0])
-        scores.append(i[1])
-    return render_template('index.html', scores=scores)
+    # lemeilleur doit être un type natif
+    lemeilleur = ''
+    for i in curseur.execute('SELECT nom, max(score) FROM jeu'):
+        lemeilleur += f"{i}"
+    return render_template('index.html', meilleur_joueur = lemeilleur)
+
+@app.route('/table')
+def renvoie_table():
+    conn = sqlite3.connect('database.db')
+    curseur = conn.cursor()
+    
+    table_str = ''
+    for i in curseur.execute('SELECT * FROM jeu'):
+        table_str += f"{i}"
+    return render_template('table.html', tableau = table_str)
