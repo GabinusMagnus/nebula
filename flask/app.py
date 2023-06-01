@@ -19,7 +19,7 @@ def renvoie_table():
     conn = sqlite3.connect('database.db')
     curseur = conn.cursor()
     
-    table_str = ''
+    table = []
     for i in curseur.execute('SELECT * FROM jeu'):
-        table_str += f"{i}"
-    return render_template('table.html', tableau = table_str)
+        table.append(i)
+    return render_template('table.html', tableau = table)
