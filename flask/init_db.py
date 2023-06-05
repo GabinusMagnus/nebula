@@ -9,8 +9,8 @@ with open('jeu.sql') as f:
 
 cur = connection.cursor()
 
-cur.execute("INSERT INTO jeu (nom, score) VALUES ('Lulu', 156316)")
-cur.execute("INSERT INTO jeu (nom, score) VALUES ('Kyky', 18619)")
+cur.execute("INSERT INTO jeu (nom, argent) VALUES ('Lulu', 156316)")
+cur.execute("INSERT INTO jeu (nom, argent) VALUES ('Kyky', 18619)")
 
 connection.commit()
 connection.close()

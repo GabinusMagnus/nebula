@@ -10,7 +10,7 @@ def index():
     
     # lemeilleur doit être un type natif
     lemeilleur = ''
-    for i in curseur.execute('SELECT nom, max(score) FROM jeu'):
+    for i in curseur.execute('SELECT nom, max(argent) FROM jeu'):
         lemeilleur += f"{i}"
     return render_template('index.html', meilleur_joueur = lemeilleur)
 
@@ -23,3 +23,6 @@ def renvoie_table():
     for i in curseur.execute('SELECT * FROM jeu'):
         table.append(i)
     return render_template('table.html', tableau = table)
+
+@app.route('/casino')
+def 
