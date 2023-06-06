@@ -1,5 +1,5 @@
 import sqlite3
-from flask import Flask, render_template
+from flask import Flask, render_template, redirect, url_for, request
 app = Flask(__name__, template_folder='templates')
 
 
@@ -24,5 +24,9 @@ def renvoie_table():
         table.append(i)
     return render_template('table.html', tableau = table)
 
-@app.route('/casino')
-def 
+@app.route('/connexion')
+def connexion():
+    if request.method == 'POST':
+        nom_joueur = request.form['nom']
+    
+return render_template('connexion.html')
