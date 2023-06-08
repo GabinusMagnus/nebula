@@ -29,4 +29,5 @@ def connexion():
     if request.method == 'POST':
         nom_joueur = request.form['nom']
     
-return render_template('connexion.html')
+    
+    #return render_template('casino.html')
