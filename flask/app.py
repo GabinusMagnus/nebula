@@ -28,6 +28,10 @@ def renvoie_table():
 def connexion():
     if request.method == 'POST':
         nom_joueur = request.form['nom']
+        global nom_joueur
     
-    
-    #return render_template('casino.html')
+    return render_template('connexion.html')
+
+@app.route('/casino')
+def casino():
+    casino_roulette = 
