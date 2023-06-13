@@ -1,5 +1,11 @@
 import sqlite3
-from flask import Flask, render_template, redirect, url_for, request
+
+# pour la roulette
+import random
+from jeux_nebula import casino
+
+
+from flask import Flask, render_template
 app = Flask(__name__, template_folder='templates')
 
 
@@ -35,3 +41,12 @@ def connexion():
 @app.route('/casino')
 def casino():
     casino_roulette = 
+
+@app.route('/roulette')
+def roulette():
+    conn = sqlite3.connect('database.db')
+    curseur = conn.cursor()
+    
+    roulette_de_la_chance = casino()
+    curseur.execute(f"INSERT INTO jeu (score) VALUES ({score_joueur})")
+    return roulette.jouer()
