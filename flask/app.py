@@ -5,7 +5,7 @@ import random
 from jeux_nebula import casino
 
 
-from flask import Flask, render_template
+from flask import Flask, render_template, redirect, url_for, request
 app = Flask(__name__, template_folder='templates')
 
 
@@ -33,14 +33,21 @@ def renvoie_table():
 @app.route('/connexion')
 def connexion():
     if request.method == 'POST':
-        nom_joueur = request.form['nom']
         global nom_joueur
+        nom_joueur = request.form['nom']
+        return redirect(url_for('connexion_reussie'))
     
     return render_template('connexion.html')
 
+@app.route('/connexion_reussie')
+def confirmation():
+    return 'connexion réussie ! Bienvenue, ', nom_joueur
+
+
 @app.route('/casino')
 def casino():
-    casino_roulette = 
+    casino_roulette = casino()
+    return casino_roulette.jouer()
 
 @app.route('/roulette')
 def roulette():
